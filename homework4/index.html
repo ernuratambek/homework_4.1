@@ -9,7 +9,7 @@
     />
     <meta name="theme-color" content="#101c2c" />
     <title>NEO Academy — обучение IT</title>
-    <link rel="stylesheet" href="/style.css" />
+    <link rel="stylesheet" href="./style.css" />
   </head>
   <body>
     <a class="skip-link" href="#main">Перейти к содержимому</a>
@@ -82,7 +82,7 @@
               <h3>HTML</h3>
               <p>Структура сайтов, теги, семантика и создание веб-страниц.</p>
               <a href="https://developer.mozilla.org/ru/docs/Web/HTML"
-                >Материалы курса →</a
+                >Материалы по HTML →</a
               >
             </article>
             <article class="course">
@@ -90,14 +90,14 @@
               <h3>CSS</h3>
               <p>Цвета, шрифты, Flexbox, Grid и адаптивная вёрстка.</p>
               <a href="https://developer.mozilla.org/ru/docs/Web/CSS"
-                >Материалы курса →</a
+                >Материалы по CSS →</a
               >
             </article>
             <article class="course">
               <span class="course-icon">03</span>
               <h3>JavaScript</h3>
               <p>Переменные, функции, условия и основы программирования.</p>
-              <a href="https://learn.javascript.ru/">Материалы курса →</a>
+              <a href="https://learn.javascript.ru/">Материалы по JavaScript →</a>
             </article>
           </div>
         </div>
@@ -110,11 +110,11 @@
             <h2>Оставь заявку на обучение</h2>
             <p>Заполни форму, чтобы выбрать интересующее направление.</p>
           </div>
-          <form action="#" method="get">
+          <form action="#application" aria-describedby="form-note">
+            <p class="form-note" id="form-note">Все поля обязательны. Имя — от двух символов. Учебная форма проверяет данные без отправки заявки.</p>
             <label for="name">Ваше имя</label>
             <input
               id="name"
-              name="name"
               type="text"
               placeholder="Например, Neo"
               required
@@ -124,21 +124,20 @@
             <label for="email">Электронная почта</label>
             <input
               id="email"
-              name="email"
               type="email"
               placeholder="example@mail.com"
               required
             />
 
             <label for="course">Выберите направление</label>
-            <select id="course" name="course" required>
+            <select id="course" required>
               <option value="" disabled selected>Выберите курс</option>
               <option value="html">HTML</option>
               <option value="css">CSS</option>
               <option value="javascript">JavaScript</option>
             </select>
 
-            <button class="button" type="submit">Отправить заявку</button>
+            <button class="button" type="submit">Проверить заявку</button>
           </form>
         </div>
       </section>
