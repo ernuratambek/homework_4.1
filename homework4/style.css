@@ -25,8 +25,13 @@ a:hover {
 }
 
 a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible {
-    outline: 3px solid #e5a333;
+    outline: 3px solid #124c89;
     outline-offset: 3px;
+}
+
+.header a:focus-visible,
+.footer a:focus-visible {
+  outline-color: #ffcc66;
 }
 
 .container {
@@ -85,7 +90,7 @@ nav a {
 }
 
 .tag {
-    color: #b47720;
+    color: #80500e;
     font-size: 12px;
     font-weight: bold;
     letter-spacing: 2px;
@@ -98,7 +103,7 @@ h1 {
 }
 
 .hero-content p, .section-heading p {
-    color: #64748b;
+    color: #475569;
     max-width: 600px;
 }
 
@@ -175,13 +180,15 @@ h1 {
 }
 
 .benefit p, .course p {
-    color: #64748b;
+    color: #475569;
     overflow-wrap: anywhere;
 }
 
 .courses-section {
     background: #eaf0f5;
 }
+
+.course a:hover { color: #814400; }
 
 .course a {
     font-weight: bold;
@@ -219,10 +226,7 @@ form button {
     margin-top: 10px;
 }
 
-.form-note {
-    color: #64748b;
-    font-size: 12px;
-}
+.form-note { color: #475569; font-size: 14px; }
 
 .footer {
     background: #101c2c;
